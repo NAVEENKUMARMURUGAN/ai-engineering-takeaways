@@ -15,4 +15,4 @@ python 001-deterministic-first/example.py
 uv run --with openai 002-cache-aware-context-assembly/example.py --pairs 6
 ```
 
-Examples use synthetic data. The live cache benchmark records provider-reported token usage, end-to-end latency, classification accuracy and estimated cost. No live benchmark results have been published yet.
+Examples use synthetic data. The live cache benchmark records provider-reported token usage, end-to-end latency, classification accuracy and estimated cost. [First measured run](002-cache-aware-context-assembly/README.md#measured-results--run-001): 59.75% lower estimated cost and 36.32% lower median latency across six requests per arm.
