@@ -15,8 +15,22 @@ Set OPENAI_API_KEY in your environment first. This sends 12 paid API requests. U
 - Both: same fixed system instruction, same cases, same model and output cap. Alternating arm order, fresh experiment ID and cache routing keys reduce confounding; they do not guarantee physical cache isolation.
 - Record actual API-reported cached tokens, request hit rate, cached-token share, classification accuracy, median end-to-end latency and estimated input/output cost. Raw per-request observations are saved to results.json.
 
-The first request is included in totals; inspect later requests separately for steady-state behaviour. Cache hits are not guaranteed. Retention, routing, minimum prefix length and eviction matter. Repeat the experiment for more confidence; this is not a controlled latency laboratory. Rates default to illustrative GPT-4.1 mini USD prices; verify current pricing and override with CLI flags. Cost is estimated from usage, not a billing export. No live results are claimed until you run it. The synthetic runbook intentionally exceeds the minimum cacheable length.
+The first request is included in totals; inspect later requests separately for steady-state behaviour. Cache hits are not guaranteed. Retention, routing, minimum prefix length and eviction matter. Repeat the experiment for more confidence; this is not a controlled latency laboratory. Rates default to illustrative GPT-4.1 mini USD prices; verify current pricing and override with CLI flags. Cost is estimated from usage, not a billing export. The first user-executed run is documented below. The synthetic runbook intentionally exceeds the minimum cacheable length.
 
 References: [OpenAI prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching), [pricing](https://openai.com/api/pricing/).
 
 **Takeaway:** Design context for reuse and measure actual cache behaviour, cost and task quality.
+
+## Measured results — run 001
+
+User-executed benchmark: 6 requests per arm, 12 total, GPT-4.1 mini pinned snapshot. [Raw observations](benchmarks/run-001.json).
+
+| Metric | Dynamic-first | Stable-first |
+|---|---:|---:|
+| Cached token share | 0% | 79.73% |
+| Requests with cached tokens | 0/6 | 5/6 |
+| Median latency | 1.014 s | 0.645 s |
+| Estimated cost (USD) | 0.0099656 | 0.0040112 |
+| Accuracy | 6/6 | 6/6 |
+
+Estimated cost fell 59.75%; median latency fell 36.32%. The first stable-first request was cold; subsequent requests each reused 3,968 tokens. This is one small synthetic run, not a production SLA or independently audited billing result. Separate routing keys and normal service variability may affect results. Costs use the script's configured rates; no retention-duration experiment was performed.
