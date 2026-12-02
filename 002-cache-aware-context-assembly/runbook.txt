@@ -1,0 +1,137 @@
+# Synthetic data platform operational runbook
+Classification: AUTH for explicit expired or invalid credentials; NETWORK for transport failures before authentication; UNKNOWN for insufficient evidence. Never infer a root cause merely from a generic error. Only classify the supplied incident; do not execute recovery actions.
+
+## Operational control 1: credential lifecycle
+For pipeline group 1, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 2: connection verification
+For pipeline group 2, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 3: incident evidence
+For pipeline group 3, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 4: change management
+For pipeline group 4, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 5: recovery validation
+For pipeline group 5, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 6: credential lifecycle
+For pipeline group 6, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 7: connection verification
+For pipeline group 7, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 8: incident evidence
+For pipeline group 8, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 9: change management
+For pipeline group 9, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 10: recovery validation
+For pipeline group 10, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 11: credential lifecycle
+For pipeline group 11, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 12: connection verification
+For pipeline group 12, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 13: incident evidence
+For pipeline group 13, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 14: change management
+For pipeline group 14, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 15: recovery validation
+For pipeline group 15, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 16: credential lifecycle
+For pipeline group 16, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 17: connection verification
+For pipeline group 17, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 18: incident evidence
+For pipeline group 18, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 19: change management
+For pipeline group 19, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 20: recovery validation
+For pipeline group 20, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 21: credential lifecycle
+For pipeline group 21, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 22: connection verification
+For pipeline group 22, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 23: incident evidence
+For pipeline group 23, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 24: change management
+For pipeline group 24, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 25: recovery validation
+For pipeline group 25, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 26: credential lifecycle
+For pipeline group 26, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 27: connection verification
+For pipeline group 27, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 28: incident evidence
+For pipeline group 28, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 29: change management
+For pipeline group 29, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 30: recovery validation
+For pipeline group 30, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 31: credential lifecycle
+For pipeline group 31, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 32: connection verification
+For pipeline group 32, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 33: incident evidence
+For pipeline group 33, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 34: change management
+For pipeline group 34, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 35: recovery validation
+For pipeline group 35, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 36: credential lifecycle
+For pipeline group 36, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 37: connection verification
+For pipeline group 37, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 38: incident evidence
+For pipeline group 38, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 39: change management
+For pipeline group 39, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 40: recovery validation
+For pipeline group 40, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 41: credential lifecycle
+For pipeline group 41, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 42: connection verification
+For pipeline group 42, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 43: incident evidence
+For pipeline group 43, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 44: change management
+For pipeline group 44, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
+
+## Operational control 45: recovery validation
+For pipeline group 45, record the service identity, environment, job identifier, incident timestamp and upstream dependencies. Confirm the error from the authoritative execution log. Do not include passwords or tokens in incident reports. Check the applicable operational procedure before suggesting recovery. Preserve the correlation identifier and capture the observed status. Escalate ambiguous failures to the responsible support team. Never modify production state as part of classification.
