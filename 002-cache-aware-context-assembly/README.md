@@ -1,19 +1,22 @@
 # 002 — Cache-aware context assembly
 
-Optimize reusable prefixes, not simply cache configuration. Place stable instructions and tool definitions ahead of request-specific context, preserving message semantics and provider requirements.
+A live A/B experiment, not a string-prefix simulation. The same synthetic operational runbook and classification workload are sent to the same pinned OpenAI model. The only intended content difference is the ordering of stable and volatile context; unique cache routing keys isolate the arms as far as the provider permits.
 
-Run:
-
-```sh
-python 002-cache-aware-context-assembly/example.py
+## Run
+```bash
+cd 002-cache-aware-context-assembly
+uv run --with openai example.py --pairs 6
 ```
+Set OPENAI_API_KEY in your environment first. This sends 12 paid API requests. Use only synthetic data. The model is GPT-4.1 mini (2025-04-14), selected to demonstrate legacy automatic prefix caching without the newer cache-write pricing model. Model availability may vary.
 
-This dependency-free example measures shared **characters**, not model tokens or actual KV-cache hits. It demonstrates ordering only. Real cache reuse depends on exact token prefixes, provider minimum lengths, retention, routing and eviction.
+## Compare
+- Dynamic-first: unique request metadata precedes the long runbook.
+- Stable-first: unchanged runbook precedes unique metadata.
+- Both: same fixed system instruction, same cases, same model and output cap. Alternating arm order, fresh experiment ID and cache routing keys reduce confounding; they do not guarantee physical cache isolation.
+- Record actual API-reported cached tokens, request hit rate, cached-token share, classification accuracy, median end-to-end latency and estimated input/output cost. Raw per-request observations are saved to results.json.
 
-For a live benchmark, run equivalent requests with the same model, workload and output limits; compare provider-reported cached input tokens, cache writes (if applicable), latency and billed cost. Repeat after cache expiry. Do not infer dollar savings from this offline demonstration.
+The first request is included in totals; inspect later requests separately for steady-state behaviour. Cache hits are not guaranteed. Retention, routing, minimum prefix length and eviction matter. Repeat the experiment for more confidence; this is not a controlled latency laboratory. Rates default to illustrative GPT-4.1 mini USD prices; verify current pricing and override with CLI flags. Cost is estimated from usage, not a billing export. No live results are claimed until you run it. The synthetic runbook intentionally exceeds the minimum cacheable length.
 
-References:
-- [OpenAI prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching)
-- [Anthropic prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
+References: [OpenAI prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching), [pricing](https://openai.com/api/pricing/).
 
-**Takeaway:** Cache-aware context assembly is an engineering strategy.
+**Takeaway:** Design context for reuse and measure actual cache behaviour, cost and task quality.
