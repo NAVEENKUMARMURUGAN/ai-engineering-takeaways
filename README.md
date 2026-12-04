@@ -6,6 +6,7 @@ Practical AI engineering principles with reproducible code examples.
 |---|---|---|
 | 001 | Deterministic-first AI engineering | [Code and explanation](001-deterministic-first/) |
 | 002 | Cache-aware context assembly | [Live API benchmark](002-cache-aware-context-assembly/) |
+| 003 | Deterministic tests + DeepEval | [Regression example](003-deepeval/) |
 
 ## Run locally
 
